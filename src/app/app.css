@@ -1,0 +1,14 @@
+.main {
+  display: flex;
+  flex-direction: column;   /* xếp dọc */
+  align-items: center;      /* căn giữa theo chiều ngang */
+  justify-content: center;  /* căn giữa theo chiều dọc */
+  min-height: 100vh;        /* chiếm toàn bộ chiều cao màn hình */
+  text-align: center;       /* căn giữa text bên trong */
+}
+.title {
+  font-size: 2.5rem;   /* tăng kích thước chữ */
+  font-weight: bold;   /* in đậm */
+  margin-bottom: 1rem; /* khoảng cách dưới */
+  text-align: center;  /* căn giữa nếu muốn */
+}

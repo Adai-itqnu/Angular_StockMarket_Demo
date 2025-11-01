@@ -1,0 +1,12 @@
+<div class="detail">
+  <h3>Chi tiết cổ phiếu</h3>
+  <div *ngIf="loading">Đang tải...</div>
+  <div *ngIf="error">{{ error }}</div>
+  <div *ngIf="stock">
+    <p><strong>Tên:</strong> {{ stock.name }}</p>
+    <p><strong>Mã:</strong> {{ stock.code }}</p>
+    <p><strong>Giá:</strong> $ {{ stock.price }}</p>
+    <p><strong>Sàn:</strong> {{ stock.exchange }}</p>
+    <p><strong>Yêu thích:</strong> {{ stock.favorite ? 'Có' : 'Không' }}</p>
+  </div>
+</div>

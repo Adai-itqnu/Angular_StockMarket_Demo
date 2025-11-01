@@ -1,0 +1,14 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-links">
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+      <a routerLink="/register" routerLinkActive="active">Register</a>
+      <a routerLink="/stock-list" routerLinkActive="active">Stock List</a>
+      <a routerLink="/create" routerLinkActive="active">Create Stock</a>
+    </div>
+    <div class="user-section" *ngIf="isLoggedIn">
+      <span class="welcome-text">Xin chào, {{ getUsername() }}</span>
+      <button (click)="logout()" class="logout-btn">Đăng Xuất</button>
+    </div>
+  </div>
+</nav>

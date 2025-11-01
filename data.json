@@ -1,0 +1,102 @@
+{
+  "stocks": [
+    {
+      "name": "123",
+      "code": "123",
+      "price": 12312112,
+      "previousPrice": 12312,
+      "exchange": "NASDAQ",
+      "id": "3",
+      "favorite": false
+    },
+    {
+      "name": "123",
+      "code": "12333",
+      "price": 1,
+      "previousPrice": 1,
+      "exchange": "NYSE",
+      "id": "5",
+      "favorite": true
+    },
+    {
+      "name": "hianh",
+      "code": "ádjf",
+      "price": 12,
+      "previousPrice": 123,
+      "exchange": "NASDAQ",
+      "id": "6",
+      "favorite": true
+    },
+    {
+      "id": "aeb0",
+      "name": "123",
+      "code": "1233",
+      "price": 112,
+      "previousPrice": 112,
+      "exchange": "NASDAQ",
+      "favorite": false
+    },
+    {
+      "id": "5a35",
+      "name": "sdfasdf",
+      "code": "ádfas",
+      "price": 123,
+      "previousPrice": 123,
+      "exchange": "NASDAQ",
+      "favorite": false
+    },
+    {
+      "id": "7f0e",
+      "name": "12312",
+      "code": "123",
+      "price": 11,
+      "previousPrice": 11,
+      "exchange": "NYSE",
+      "favorite": false
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@example.com"
+    },
+    {
+      "id": "2",
+      "username": "user1",
+      "password": "user123",
+      "email": "user1@example.com"
+    },
+    {
+      "id": "3",
+      "username": "demo",
+      "password": "demo123",
+      "email": "demo@example.com"
+    },
+    {
+      "id": "8442",
+      "username": "anhdai",
+      "password": "123123",
+      "email": "123@gmail.com"
+    },
+    {
+      "id": "33f7",
+      "username": "demo123",
+      "password": "dai123",
+      "email": "demo@gmail.com"
+    },
+    {
+      "id": "1651",
+      "username": "demo2",
+      "password": "dai123",
+      "email": "demo2@gmail.com"
+    },
+    {
+      "id": "087d",
+      "username": "test",
+      "password": "dai123",
+      "email": "test@gmail.com"
+    }
+  ]
+}

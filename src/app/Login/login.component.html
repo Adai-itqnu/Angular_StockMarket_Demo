@@ -1,0 +1,26 @@
+<div class="login-container">
+  <h2>Đăng Nhập</h2>
+  
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label>Tên Đăng Nhập: *</label>
+      <input type="text" formControlName="username" />
+      <div class="error" *ngIf="username?.invalid && username?.touched">
+        Tên đăng nhập là bắt buộc
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Mật Khẩu: *</label>
+      <input type="password" formControlName="password" />
+      <div class="error" *ngIf="password?.invalid && password?.touched">
+        Mật khẩu là bắt buộc
+      </div>
+    </div>
+
+    <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+    <button type="submit" [disabled]="loginForm.invalid">Đăng Nhập</button>
+  </form>
+
+</div>

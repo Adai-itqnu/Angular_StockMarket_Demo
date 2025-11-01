@@ -1,0 +1,43 @@
+<div class="container">
+  <div class="stock-list">
+    <h2>Danh sách cổ phiếu</h2>
+
+    <div class="search-container">
+      <input
+        type="text"
+        [(ngModel)]="searchTerm"
+        (input)="onSearch()"
+        placeholder="Tìm theo tên, mã"
+        class="search-box"
+      />
+    </div>
+
+    <div *ngIf="loading">Đang tải dữ liệu...</div>
+    <div *ngIf="error" class="error">{{ error }}</div>
+
+    <div class="stocks">
+      <stock-item
+        *ngFor="let stock of filtered; trackBy: trackByCode"
+        [stock]="stock"
+        (favorite)="onFavorite($event)"
+        (view)="onView($event)"
+        (edit)="onEdit($event)"
+        (delete)="onDelete($event)"
+      >
+      </stock-item>
+    </div>
+
+    <div *ngIf="!loading && !error && filtered.length === 0">Không tìm thấy cổ phiếu nào.</div>
+  </div>
+
+  <div class="sidebar">
+    <div *ngIf="selectedDetail">
+      <stock-detail [stock]="selectedDetail"></stock-detail>
+    </div>
+
+    <div *ngIf="editing">
+      <stock-edit [stock]="editing" (save)="onSaveEdit($event)" (cancel)="onCancelEdit()">
+      </stock-edit>
+    </div>
+  </div>
+</div>

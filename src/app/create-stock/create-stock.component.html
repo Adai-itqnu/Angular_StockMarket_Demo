@@ -1,0 +1,27 @@
+<h2>Create Stock Form</h2>
+
+<form [formGroup]="stockForm" (ngSubmit)="onCreate()">
+  <p>The following element changes from green to red when it is invalid</p>
+  <input type="text" placeholder="Stock Name" formControlName="name"
+         [ngClass]="name?.valid ? 'positive' : 'negative'">
+  <p>The following element changes from yellow to red when it has been modified</p>
+  <input type="text" placeholder="Stock Code" formControlName="code"
+         [ngClass]="code?.valid ? 'unchange' : 'change'">
+  <p>The following element changes from yellow to red when it is visited</p>
+  <input type="number" placeholder="Stock Price" formControlName="price"
+         [ngClass]="price?.valid ? 'unchange' : 'change'">
+  <br><br>
+  <label for="exchange">Sàn giao dịch : </label>
+  <select id="exchange" formControlName="exchange">
+    <option value="">-- Chọn sàn --</option>
+    <option value="NASDAQ">NASDAQ</option>
+    <option value="NYSE">NYSE</option>
+  </select>
+  <br><br>
+  <label>
+    <input type="checkbox" formControlName="confirm">
+    I confirm that the information provided above is accurate!
+  </label>
+  <br><br>
+  <button type="submit" [disabled]="stockForm.invalid">Create</button>
+</form>

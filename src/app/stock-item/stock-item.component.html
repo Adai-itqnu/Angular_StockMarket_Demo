@@ -1,0 +1,16 @@
+<div class="stock-container">
+  <div class="stock-info" (click)="onView()">
+    <div class="name">{{ stock.name }} ({{ stock.code }})</div>
+    <div [ngClass]="stock.isPositiveChange() ? 'positive' : 'negative'">$ {{ stock.price }}</div>
+    <div class="exchange">Sàn: {{ stock.exchange }}</div>
+  </div>
+
+  <div class="stock-actions">
+    <button class="action-btn favorite" (click)="onToggleFavorite(); $event.stopPropagation()">
+      {{ stock.favorite ? 'Bỏ yêu thích' : 'Yêu Thích' }}
+    </button>
+    <button class="action-btn view" (click)="onView(); $event.stopPropagation()">Chi tiết</button>
+    <button class="action-btn edit" (click)="onEdit(); $event.stopPropagation()">Sửa</button>
+    <button class="action-btn delete" (click)="onDelete(); $event.stopPropagation()">Xóa</button>
+  </div>
+</div>

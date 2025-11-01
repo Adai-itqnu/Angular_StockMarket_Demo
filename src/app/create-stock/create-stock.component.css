@@ -1,0 +1,16 @@
+.title-create input{
+    /*background-color: rgb(255, 210, 255);*/
+}
+.positive {
+  background-color: rgb(178, 247, 178);              /* giá tăng màu xanh */
+}
+.negative { 
+  background-color: rgb(249, 213, 249);;                /* giá giảm màu đỏ */
+}
+.change {
+    background-color: rgb(249, 213, 249);; 
+}
+.unchange {
+    background-color:  rgb(178, 247, 178); ;
+}
+
